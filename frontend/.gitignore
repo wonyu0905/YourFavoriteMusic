@@ -1,0 +1,10 @@
+node_modules/
+.npm
+npm-debug.log
+dist/
+
+build/
+
+.env
+
+.DS_Store
